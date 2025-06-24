@@ -9,7 +9,7 @@ Added all local road names that intersect with each regional road segment.
 
 
 ## Traffic Signal Opportunity Map
-![map screenshot.png](map%20screenshot.png)
+![map screenshot](Images/map%20screenshot.png)
 
 Yellow represents a low opportunity score, and red represents a high opportunity score.
 
@@ -23,6 +23,6 @@ Explore other datasets in SDW, different datasets may produce similar outcomes b
 
 ### TODO2:
 Need an invitation to ArcGIS Online if migrating to Power BI.
-<img src="img.png" alt="Map Screenshot" width="300"/>
+<img src="Images/img.png" alt="Map Screenshot" width="300"/>
 
 
