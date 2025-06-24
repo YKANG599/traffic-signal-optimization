@@ -1,0 +1,447 @@
+SEGMENTID,road_names,total_intersections,signalized_intersection,york_region_signals,local_municipal_signals,province_signals,opportunity_score
+01-02,"Arnold, Clark, Colborne, Crestwood, Doncaster, Elgin, Glen Cameron, Grandview, Highland Park, Morgan, Old Jane, Thornhill Summit, Thornridge, Woodward",14,7,7,0,0,98
+01-03,"Bay Thorn, Bunker, Helen, Kirk, Langstaff, Longbridge, Royal Orchard, Thornhill, Thornhill Summit, Uplands",10,2,2,0,0,20
+01-06M,"Bantry, Oak, Scott, Westwood",4,,,,,
+01-08M,"Baif, May, Observatory, Weldrick",4,,,,,
+01-10M,"Arnold, Bedford Park, Benson, Centre, Crosby, Dunlop, Hunt, Industrial, Levendale, Lorne, Oxford, Richmond, Wright",13,,,,,
+01-14M,"Harris, Jefferson Forest, Tower Hill, Townwood",4,,,,,
+01-16,"Bond, Estate Garden, Lake, Muirhead, Old Colony, Silver Maple",6,3,3,0,0,18
+01-18,"Ashfield, Aubrey, Blackforest, Coon's, Elm Grove, Maple Grove, Regatta, Ridge, St Laurent, Worthington",10,5,5,0,0,50
+01-20,"Calla, Elderberry, Gilbert, Glensteeple, Hunters Glen, Ridge, Royal Hill",7,3,2,1,0,21
+01-26M,"Bennington, Joe Persechini, Savage, Sawmill Valley",4,,,,,
+01-27M,Eagle,1,,,,,
+01-28M,Eagle,1,,,,,
+01-30,"Aspenwood, Bonshaw, Bristol, Dawson Manor, Kingston, London",6,6,6,0,0,36
+01-34,"Crimson King, Dog Wood",2,3,3,0,0,6
+03-01,"Clayton, Denison",2,2,2,0,0,4
+03-02,"Denison, Highglen, Lee",3,4,4,0,0,12
+03-03,Duffield,1,1,1,0,0,1
+03-04,"Avoca, Castan, Eton, Helen, Unionville, YMCA",6,3,3,0,0,18
+03-06,"Austin, Birchview, Carlton, Denby, Second, The Bridle",6,4,4,0,0,24
+03-08,"Angus Glen, Beckett, Bur Oak, Castlemore, New Yorkton, Nipigon, Schoolhouse, The Fairways, Vanderbergh, Wilfred Murison, York Downs",11,4,4,0,0,44
+03-14,Kennedy,1,,,,,
+03-16,Spring Vista,1,,,,,
+03-22,"Elia, Hill Country, Jesse Thomson",3,,,,,
+03-24,William Linton,1,,,,,
+03-34,Bridle,1,,,,,
+03-54,"Jackie, Kay De, Kennedy, Mahoney, Metro, Patty",6,,,,,
+06-01,"Great Gulf, Ronrose, Snidercroft",3,3,3,0,0,9
+06-02,"Doney, Jardin, Rockview",3,1,1,0,0,3
+06-04,"Administration, Bowes, Rivermede",3,3,3,0,0,9
+06-06,"Alberta, Gantner, Sherwood Park",3,1,1,0,0,3
+06-08,"Arzene, Barrhill, Church, Cromwell, Dina, Fieldgate, Kelly, Knightswood, Merino, Naylon",10,5,5,0,0,50
+06-10,"Drummond, Killian, Masters, McNaughton, Railway",5,4,4,0,0,20
+06-12,"Peak Point, Vista",2,2,2,0,0,4
+06-14,Maloy,1,1,1,0,0,1
+06-16,"Burton, Clearview, Elizabeth, McDonald, Sculptors, Station",6,3,3,0,0,18
+06-18,"Carmichael, Dennison, George Armstrong, Heritage, Humber, Kingscross, McClure, Norman",8,1,1,0,0,8
+06-22,"Cavell, Dearbourne",2,1,1,0,0,2
+06-91,Bowes,1,,,,,
+07-07,"Gibraltar, New Huntington",2,2,1,1,0,4
+07-08,Vaughan Valley,1,2,1,0,1,2
+07-10,"Martin Grove, Parkfield, Woodstream",3,4,4,0,0,12
+07-11,"Lansdowne, McKenzie, Wallace",3,1,1,0,0,3
+07-12E,"Bruce, Helen",2,,,,,
+07-12M,"Bruce, Helen, Wigwoss",3,,,,,
+07-12W,"Bruce, Glazebrook, Wigwoss",3,,,,,
+07-14E,"Marycroft, Nova Star, Whitmore",3,,,,,
+07-14M,"Aberdeen, Ansley Grove, Marycroft, Nova Star, Whitmore",5,,,,,
+07-14W,"Aberdeen, Ansley Grove, Nova Star",3,,,,,
+07-16E,"Colossus, Commerce, Interchange, Millway",4,,,,,
+07-16M,"Commerce, Millway",2,,,,,
+07-16W,"Applewood, Commerce, Edgeley, Millway",4,,,,,
+07-18E,"Costa, Creditstone, Maplecrete",3,,,,,
+07-18M,"Creditstone, Maplecrete",2,,,,,
+07-18W,"Creditstone, Maplecrete",2,,,,,
+07-19E,"Baldwin, Hillside",2,,,,,
+07-19W,"Bowes, Rivermede",2,,,,,
+07-20,"Bradwick, Rivermede",2,2,2,0,0,4
+07-22,Thornhill Woods,1,2,2,0,0,2
+07-24E,Hunter's Point,1,,,,,
+07-24M,Hunter's Point,1,,,,,
+07-24W,Hunter's Point,1,,,,,
+07-26E,"Red Maple, Silver Linden",2,,,,,
+07-26W,"Red Maple, Silver Linden",2,,,,,
+07-28E,"Commerce Valley, Park, Pond, Saddlecreek, Times",5,,,,,
+07-28M,"Beaver Creek, Chalmers, Commerce Valley, Park, Saddlecreek, Times, Valleymede",7,,,,,
+07-28W,"Beaver Creek, Chalmers, Doncrest, Rockwell, Saddlecreek, Valleymede",6,,,,,
+07-29E,Commerce Valley,1,,,,,
+07-29M,"Beaver Creek, Commerce Valley",2,,,,,
+07-29W,"Aristotle, Beaver Creek",2,,,,,
+07-30E,"Cochrane, Valhalla",2,,,,,
+07-30M,"Allstate, Aristotle, Valhalla",3,,,,,
+07-30W,"Allstate, Aristotle, Frontenac",3,,,,,
+07-32E,"Courtyard, Fairburn, Lunar, Rodick, Town Centre",5,,,,,
+07-32M,"Fairburn, Lunar, Montgomery, Town Centre",4,,,,,
+07-32W,"Circa, Courtyard, Lunar, Montgomery, Rodick, Town Centre",6,,,,,
+07-34,"Birchmount, Eureka, Main Unionville, Meadowbrook, Sciberras, South, Union, Uptown, Verclaire, Verdale, Village, Water Walk, William Saville",13,7,7,0,0,91
+07-36,"Bullock, Oakcrest, Second, Swansea",4,4,4,0,0,16
+07-38,"Conservation, Galsworthy, Grandview, Jonquil, Laidlaw, McPhillips, Milne, Ovida, Robinson, Windridge",10,4,4,0,0,40
+07-40,"Albert, Christman, Cosburn, Jerman, Washington, Wideman, Wootten",7,3,3,0,0,21
+07-41,"Bur Oak, Cornell Rouge, Diamondwood, Markham Veteran's, Stoney Stanton, William Forster",6,3,3,0,0,18
+07-92,Garden,1,1,1,0,0,1
+07-93,Creswicke,1,,,,,
+07-94,Royal Gate,1,,,,,
+08-01,"Denison, Idema, Steelcase",3,2,2,0,0,6
+08-02,"Denison, Esna Park",2,2,2,0,0,4
+08-03,"14th, Burncrest, Esna Park, Miller, Riviera, Shields",6,4,4,0,0,24
+08-04,"Lanark, Perth, Yorktech",3,1,1,0,0,3
+08-06,"Apple Creek, Buttonville, Centurian, Hooper, Lunar, McIntosh, Millbrook, Valleywood",8,5,5,0,0,40
+08-08,"Calvert, Hillmount, Markland, Oakford, Personna, Rodick",6,2,2,0,0,12
+08-10,"Betty Roman, Cathedral High, Flato, Markland, Russell Dawson, Victoria Square",6,3,3,0,0,18
+08-12,"Bishop's, Breyworth, Gillings, Honda, Lord Melborne, Prince of Wales, Victoria Square",7,3,3,0,0,21
+08-16,"Cardico, Gordon Collins, Gormley Industrial",3,,,,,
+08-18,"Cedar Ridge, Skyridge",2,,,,,
+08-20,"Abbotsford, Donvale",2,,,,,
+08-22,"Executive, Hunters, Joyce, Marjorie, Slaters, Vanvalley",6,,,,,
+08-30,Garfield Wright,1,,,,,
+08-32,Pagewood,1,1,1,0,0,1
+08-44,Garrett Styles,1,2,2,0,0,2
+08-46,"Arlington, Biscayne, Cap, Dovedale, Logistics, Riveredge, Riverglen",7,4,4,0,0,28
+08-48,"Dunnville, Wexford",2,2,2,0,0,4
+08-55,Barton,1,,,,,
+08-97,Union,1,,,,,
+09-52,"Burke, East, Hawkins, High, Market Square, Middle, River, Snooks, West",9,1,1,0,0,9
+09-53,"Black River, High",2,1,1,0,0,2
+09-54,"Allen, Black River, Grew, O'Connor, Pride, Roanoak, Wood River",7,1,1,0,0,7
+11-08,"Chinook, Henry, Kinsley, Nobleview, Tomlinson, Wellington",6,,,,,
+11-10,"Elizabeth, Greenside, Lynwood, Old King, Royal, Wellar, Woodhill",7,2,2,0,0,14
+11-18,"Burns, Charles, John, Kinghorn, Peter Glass",5,3,3,0,0,15
+11-20,"Alex Campbell, Banner, Doctors, Fisher, Hoop, King, Patton, Spring Hill, Stan Roots, Warren, William",11,5,5,0,0,55
+11-22,Heathervale,1,1,1,0,0,1
+11-24,"Bond, Greywacke, Hughes, Kingshill, McCachen, Parker, Schomberg, Shaver, Toscanini",9,4,4,0,0,36
+12-02,Simonston,1,2,2,0,0,2
+12-03,"14th, Green, Lyndhurst, Rosemount, Summerdale, Tanglewood",6,4,4,0,0,24
+12-04,"Commerce Valley, Minthorn",2,2,2,0,0,4
+12-06,"Beaver Creek, Pearce, Wilmot",3,3,3,0,0,9
+12-08,"Greenhill, Headford, Orlando, Staples",4,2,2,0,0,8
+12-10,"Performance, Princeton, Toporowski, Via Renzo",4,2,2,0,0,8
+12-12,"John Birchall, McCague, William F. Bell",3,2,2,0,0,6
+12-14,Gormley,1,1,1,0,0,1
+12-16,"Longworth, William Logan",2,1,1,0,0,2
+12-20,"Bovair, Westview",2,,,,,
+12-22,Don Hillock,1,,,,,
+12-24,"Addison Hall, Desjardins, Holladay, Monarch Park, Roy Harper, William Graham",6,2,2,0,0,12
+12-26,"Broughton, Cenotaph, Forest Grove, Ivsbridge, Kingdale, Melvin Robson, Poppy, Stonehaven, Veterans",9,2,2,0,0,18
+12-27,"Bogartown, Crowder, Gorham",3,,,,,
+12-28,"Birchwood, Gorham, Lemar, Srigley, Stackhouse",5,2,2,0,0,10
+12-30,"Brook Gardens Marsh, Elgin, Jacarandah, Janette, Leslie Valley, Ringwell, Stellar, Wayne",8,5,5,0,0,40
+12-32,"Arthur Hall, Colonel Wayling, David Willson, Judah Doan, Manor Hampton, Ward",6,1,1,0,0,6
+12-36,"Jim Mortson, Milne, Seaview, Walter English",4,,,,,
+12-37,"Balmoral, Testa",2,,,,,
+12-44,"Annshiela, Beverley, Brecken, Crestview, Elmdale, Garrett Styles, Hollywood, Irene, Joe Dales, Lakeview, McMillan, Miami, Pasadena, Terrace, Terrell, Walter",16,2,2,0,0,32
+12-46,"Bayview, Bessborough, Biscayne, Cameron, Channel, Dovedale, Elm, Mac, Marina, Pine Beach, Pleasant, Richmond Park, Riveredge, Riverglen, Royal, The Queensway, Willow, Woodland, Wynhurst",19,4,4,0,0,76
+13-24,"Olive, Thompson",2,1,1,0,0,2
+13-26,"Christopher, Colony Trail, Earls, Grist Mill, Hill, Holland River, Newmarket, Queen, Stonehill, Valleyview",10,2,2,0,0,20
+13-28,"Allangrove, Countryman, Murrell",3,2,2,0,0,6
+13-29,"Charles, Colonel Wayling, Conn, Donlands, Howard, Parnham, William",7,1,1,0,0,7
+13-39,"Birchard, Don Rose, King",3,2,1,0,1,6
+13-40,"Alice, Cupples Farm, Royal Oak, Samuel Harper",4,,,,,
+14-18,Stallions,1,,,,,
+14-22,Milos,1,,,,,
+14-26,"Ciraco, Muirhead",2,2,2,0,0,4
+14-28,"Bridgewater, Ridgewood, Trailwood",3,1,1,0,0,3
+14-29,Gormley,1,3,2,0,1,3
+14-30,"Brillinger Industrial, Doner, Union",3,1,0,0,1,3
+14-32,Stalwart Industrial,1,1,1,0,0,1
+14-36,McCowan,1,1,1,0,0,1
+14-91,Union,1,,,,,
+15-20,King View,1,,,,,
+15-24,"George, Haida, Harriman, Hilldale, Machell, McDonald, McLeod, Mill, Murray, Temperance, Timpson",11,5,5,0,0,55
+15-26,"Berczy, Industrial, John West, Larmont, Mary, Victoria, Walton, Wells",8,4,4,0,0,32
+15-28,"Conover, Elyse, Kaleia, Mavrinac",4,3,3,0,0,12
+15-29,"First Commerce, Goulding",2,3,2,0,1,6
+15-30,Gemmill,1,1,0,0,1,1
+15-32,Ram Forest,1,2,2,0,0,2
+15-36,"Forestview, Percy Wright",2,1,1,0,0,2
+15-38,"Felcher, Grayfield, Greenan, Sandy",4,1,1,0,0,4
+15-40,"Hollinrake, McFarland, McMullen",3,2,1,0,1,6
+15-42,"Island Lake, Lake Woods",2,,,,,
+16-12,Edward Pottage,1,,,,,
+16-14,"Cook, Weedon",2,,,,,
+17-01,"Flavelle, Friuli",2,,,,,
+17-02,"Legion Court, Pioneer",2,,,,,
+17-04,"Davidson, Gamble, Hartman, Hayhoe, Monsheen, Pine Grove, Thistlewood, Wakelin, Willis",9,4,4,0,0,36
+17-06,"Arista, Humberwood, Kiloran, Wycliffe",4,2,2,0,0,8
+17-08,"Canada Company, Napa Valley, Sonoma, Spring Berry, Sunset, Turning Leaf, Tuscan Woods",7,3,3,0,0,21
+18-56,Roxanna,1,1,0,0,1,1
+18-58,"Bedford, Carolyn, Elizabeth, Evans, Mum's",5,,,,,
+19-24,"Lady Gwillim, Woodspring",2,3,3,0,0,6
+19-28,"Murrell, Old Green",2,3,3,0,0,6
+19-29,Harry Walker,1,3,1,0,2,3
+21-52,"Florence, Griffith, Hastings, Johnston, Lindell, Main, Pineview, Station",8,,,,,
+21-53,"Chambers, Halmar Park, Quinn",3,,,,,
+21-54,Moorings,1,,,,,
+24-02,Gibraltar,1,,,,,
+24-04,"Fogal, Nativio, Traverse",3,,,,,
+24-06,"Can-Ar, Trade Valley",2,,,,,
+25-06,Garnet Williams,1,,,,,
+25-08,"Barons, Garnet Williams, Timber Creek",3,4,3,1,0,12
+25-10,St Padre Pio,1,1,1,0,0,1
+25-14,"De La Roche, Fossil Hill, Jutland, Lawford, Millwood, Poetry, Vellore, Via Campanile, Woodend",9,4,4,0,0,36
+25-15,"Cityview, Starling, Vellore Park, Vellore Woods",4,4,3,0,1,16
+25-16,"Amusement, Coaster, Wellness",3,2,1,0,1,6
+25-18,"Avro, Gram, Jackson, Killian, McNaughton, Melville, Netherford",7,6,6,0,0,42
+25-20,"Grand Trunk, Hill, McNaughton, Ontario, Peter Rupert, Richmond",6,4,4,0,0,24
+25-22,"Ilan Ramon, Sir Benson, Thomas Cook, Via Romano",4,3,3,0,0,12
+25-24,"Arnold, Atkinson, Don Head Village, Harding, Headdon, Trench",6,4,4,0,0,24
+25-26,"Baker, Beaverton, Cedar, Church, Colborne, Essex, Lawrence, Lennox, Maple, Newkirk, Norfolk, Pugsley, Ruggles, Sussex",14,5,5,0,0,70
+25-28,"Boake, Forestwood, Frank Endean, Old Markham, Shirley, Spadina",6,6,6,0,0,36
+25-29,"Matawin, Via Renzo, Vogell",3,3,2,0,1,9
+25-30,"Markland, Nichols",2,3,2,0,1,6
+25-32,"Cachet, Decourcy, Hazelton, Jennings, Old 17th, Richard Person, Walsingham",7,2,2,0,0,14
+25-34,"Angus Glen, Glenbourne Park, Prospector's",3,4,4,0,0,12
+25-36,"Percy Reesor, Ridgecrest, Stonebridge, The Bridle, William Berczy",5,3,3,0,0,15
+25-38,"Greenspire, Mingay, Ralph Chalmers, Roy Rainey, Stricker",5,3,2,0,1,15
+25-41,Delray,1,,,,,
+25-92,"Finland, Humber Bridge, Timber Creek",3,,,,,
+26-24,"Cliff, McKinley, Shining Hill, Willow Farm, Woodland Hills",5,2,2,0,0,10
+26-26,"Earl Stewart, Gateway, Industrial, Old Yonge, Pinnacle, Trent",6,4,4,0,0,24
+26-28,"Alex Brodie, Clifford Dalton, Mavrinac, Mowder, Thomas Phillips, William Graham",6,2,2,0,0,12
+26-29,"Ed Douglas, Melvin Robson",2,1,1,0,0,2
+27-02,"Royal Gate, Toronto RV",2,2,2,0,0,4
+27-04,"Ashbridge, Innovation, Medallion, Milani, Nickel, Zenway",6,3,3,0,0,18
+27-06,"John Lawrie, Martin Grove, Royalpark, Sanremo",4,3,3,0,0,12
+27-08,"Broda, Humber Bridge",2,,,,,
+27-09,Humber Bridge,1,,,,,
+27-10,Annsleywood,1,,,,,
+27-12,"Forest Heights, Hedgerow, The, Vivot",4,1,1,0,0,4
+27-16,"Diana, Ellis, Old King, Oliver Emmerson, Parkview",5,1,1,0,0,5
+27-18,"Fairmont Ridge, Hill Farm, Mactaggart, Norman, Parkheights, Sheardown, Wilsen",7,3,3,0,0,21
+27-28,"Dillane, Dr. Kay, Main, Maynard, Proctor",5,1,1,0,0,5
+27-92,Royal Gate,1,,,,,
+27-95,Annsleywood,1,,,,,
+29-24,"Colesbrook, Gamble Glen, Harvest, Jenny Thompson, Lacewood, Rollinghill, Rothbury, Selwyn",8,2,2,0,0,16
+29-26,"Anglin, Delisle, Devonsleigh, Jefferson Forest, Linda Margaret, Long Hill, Post Oak, Rochester Hill",8,1,1,0,0,8
+30-14,"Hoover Park, Loretta, Mantle, McKean",4,,,,,
+31-24,"Crossland, Eagle, Ford Wilson, McGregor Farm, Mitchell, William Booth",6,4,4,0,0,24
+31-25E,"Barbara, George, Lorne, Main, Niagara, Parkside, Wilstead",7,,,,,
+31-25M,"Longford, Lorne, Main, Parkside",4,,,,,
+31-25W,"Barbara, George, Hill, Longford, Lorne, Main, Vincent",7,,,,,
+31-26E,"Charles, Main, Prospect, Superior",4,,,,,
+31-26M,Main,1,,,,,
+31-26W,"Bayview, Lundy's, Main",3,,,,,
+31-28E,"Prospect, Roxborough",2,,,,,
+31-28M,"Alexander, Ashton, Belfry, Carlson, Hamilton, Howard, Huron Heights, Lundy's, Patterson, Prospect, Roxborough",11,,,,,
+31-28W,"Bolton, Lundy's, Patterson, Roxborough",4,,,,,
+31-29,"Forhan, Harry Walker",2,4,3,0,1,8
+31-32,Bales,1,1,1,0,0,1
+31-38,Pine Hills,1,,,,,
+32-28,"Bruce, Canal, Park",3,,,,,
+32-30,"Laurendale, Thornlodge",2,1,1,0,0,2
+32-56,Mill Pond,1,,,,,
+33-30,"John Dallimore, Lowndes",2,2,2,0,0,4
+34-02,"Barrister's, Doncrest, Elm Ridge Acres, Fairfield, Hunt Club, Laureleaf, Proctor, Steele Valley, Thornlea, Whitelaw",10,2,2,0,0,20
+34-03,"Dunsinane, Green, Langstaff, Romfield, Sycamore, Willowbrook",6,6,6,0,0,36
+34-06,"Bantry, Blackmore, Briggs, Creswicke, Duncan, High Tech, Loredana, Pathlane, Springbrook",9,4,4,0,0,36
+34-08,"Ardwold, David Dunlap, Elmwood, Fern, Hillsview, Old Markham, Palmer, Weldrick",8,3,3,0,0,24
+34-10,"Alper, Cartier, Cassata, Centre, Crosby, Farmstead, Frank Endean, Judlea, Maramak, Redstone, Rockport, Taylor Mills, Windhurst",13,4,4,0,0,52
+34-12,"Megarry, Subrisco, Wisconsin, Woodriver",4,2,2,0,0,8
+34-14,"Forest Ridge, Glen Meadow, Summit Trail, Worley Hall",4,,,,,
+34-16,"Anchusa, Balliol, Bayview Park, Dariole, Old Colony",5,2,2,0,0,10
+34-18,"Newman, Snively",2,,,,,
+34-20,"Benville, Steeplechase",2,,,,,
+34-22,"Chas Smith, Rickard, Stone, Strawbridge Farm",4,2,2,0,0,8
+34-24,"Borealis, Hartwell, Hollandview, Hollidge, Pedersen, River Ridge, Spring Farm",7,6,6,0,0,42
+34-26,"Ballymore, Brooker, Carberry, Laurelwood, McBean, Newpark, Silken Laumann, Stonehaven",8,5,5,0,0,40
+34-27,"Bondi, College, Gorham, Mulock, Pearson, Penrose, Second, Water",8,,,,,
+34-28,"Gorham, Grace, Granby, Lundy's, Lydia, Poplar, Prospect, Queen, Srigley, Timothy, Water, Wellington",12,2,2,0,0,24
+34-34,"Chessington, Hillcrest, Silk Twist",3,,,,,
+34-36,Evans Farm,1,,,,,
+34-90,Royal Orchard,1,,,,,
+38-02,"Chabad, Clark, Crestwood, Milner, Townsgate",5,5,5,0,0,25
+38-03M,"Atkinson, Beverley Glen, Flamingo, New Westminster, Worth",5,,,,,
+38-03N,"Atkinson, Beverley Glen, Flamingo",3,,,,,
+38-03S,"Beverley Glen, New Westminster, Park, Westmount, Worth",5,,,,,
+38-06M,"Autumn Hill, Ner Israel, Summeridge, Teefy",4,,,,,
+38-06N,Birch,1,,,,,
+38-08,"George Kirby, Lebovic Campus, Marc Santi, McCallum, Pemberton, Shaw, Stockdale, Valley Vista, Weldrick",9,4,4,0,0,36
+38-10,"Fitzmaurice, Lady Dolores, Lady Nadia, Mill, Oxford, Queen Filomena, Regent",7,2,2,0,0,14
+38-12,"Canyon Hill, Shaftsbury, Woodland Acres",3,1,1,0,0,3
+38-14,"Collin, Hearthside, Milos, Tower Hill",4,2,2,0,0,8
+38-16,"Augustine, Kingshill, Milos",3,3,3,0,0,9
+38-18,"Humberland, Laurier, Madison, Portage, Prince Arthur, Puccini, Verdi",7,1,1,0,0,7
+38-20,McClellan,1,1,1,0,0,1
+38-22,"Highland, Kennedy",2,2,2,0,0,4
+38-24,"Aurora Heights, Heathwood Heights, Orchard Heights, Treegrove",4,,,,,
+38-26,"Coventry Hill, Old Bathurst, William Dunn, Woodland Hills",4,,,,,
+38-28,"Clearmeadow, Keith, Sykes",3,3,3,0,0,9
+38-30,"Clifford Perry, Woodspring",2,1,1,0,0,2
+40-20,Charles Baker,1,,,,,
+40-24,"Bloomfield, Elderberry, Red Cardinal, Soleil",4,4,4,0,0,16
+40-26,"Old Bloomington, Paradelle, Steeplechase, Worthington",4,2,2,0,0,8
+40-28,Babcock,1,1,1,0,0,1
+40-32,"Lakeview, Preston, William",3,1,1,0,0,3
+40-40,Thornbay,1,,,,,
+40-42,Green Gables,1,2,2,0,0,2
+45-26,"Anchor, Silk Twist",2,,,,,
+45-28,Jim Benton,1,,,,,
+48-02,Fieldside,1,1,1,0,0,1
+48-04,"Copper Creek, Sevendale",2,1,1,0,0,2
+48-06,"Riverlands, Rustle Woods, White's Hill, William Forster",4,,,,,
+48-08,Country Glen,1,1,1,0,0,1
+48-09,"Carl Tipe, Castlemore, Delray, Thomas Wakeling",4,2,2,0,0,8
+49-08,"Barons, Charles Cooper, Coldspring, Howland Mill, Klein's, Ranchview, Whisper",7,,,,,
+49-14,"Arbordale, Purpleville",2,,,,,
+49-15,Cityview,1,2,2,0,0,2
+49-16,"Mosque, Shipwill",2,2,1,0,1,4
+49-18,"Cranston Park, St. Joan of Arc",2,3,3,0,0,6
+49-20,Rodinea,1,1,1,0,0,1
+49-21,Teston,1,,,,,
+49-22,"Lady Fenyrose, Quail Run, Saul, Teston, Torah, Via Romano",6,2,2,0,0,12
+49-24,"Creekview, Hiram, Larratt, Peterhouse, Regent, Shaftsbury, Tannery",7,4,4,0,0,28
+49-26,"Blue Grass, Edward, Enford, Neal, Newkirk, Ohio, Rose Branch, Yorkland",8,5,5,0,0,40
+49-28,"Melbourne, Redstone, Shirley",3,4,4,0,0,12
+49-29,John Birchall,1,3,2,0,1,3
+49-31,"Duke of York, Prince Regent, Victoria Square",3,2,2,0,0,6
+51-32,"Chapman, Queen",2,,,,,
+51-33,"Mortonvale, North, Queen, School, Thompson, Walker, West",7,,,,,
+51-34,"Beckett, Dutch Settlers, Olive, Thompson",4,,,,,
+51-36,"Cedar, Maple, Parkside",3,,,,,
+53-02,"Clark, Draper, Glen Shields, Maison Parc, Viceroy",5,4,4,0,0,20
+53-03,"Beverley Glen, Caraway, King High, Racco",4,2,2,0,0,8
+53-06,"Apple Blossom, Autumn Hill, Confederation, Dufferin Hill, Fernstaff, Summeridge, Ten Oaks",7,3,3,0,0,21
+53-08,"District, Freedom, Ivy Glen, Marc Santi, Maurier, Valley Vista",6,3,3,0,0,18
+53-10,"Eagles Landing, Sir Benson, Teston",3,,,,,
+53-12,"Athabasca, Beakes, Hunterwood, Teston",4,,,,,
+53-16,Nicort,1,1,1,0,0,1
+53-18,"Charles Baker, Tatton",2,1,1,0,0,2
+53-20,Fairfield,1,,,,,
+55-02,"Doughton, Interchange, Peelar",3,2,2,0,0,6
+55-04,"Apple Mill, Applewood, Bent Tree, Cidermill, Macintosh, Pennsylvania, Pippin, Portage",8,4,4,0,0,32
+55-06,"Bagg, Bass Pro Mills, Courtland, Edilcan, Gensal, Korda, Locke, Riverock",8,4,4,0,0,32
+55-08,"Auto Vaughan, Avro, Norwood, Springside",4,4,4,0,0,16
+55-10,"Ahmadiyya, America, Brandon Gate, Cunningham, Frederick Banting, Grand Valley, Roseheath, Tierra, Vaughan Healthcare",9,5,5,0,0,45
+55-12,McGown,1,1,1,0,0,1
+55-16,Collard,1,1,1,0,0,1
+55-18,Westgate,1,,,,,
+55-22,"Dearbourne, King's Summit, Kingswood",3,,,,,
+55-24,"King Hills, Mount Mellick",2,,,,,
+56-01,"Aviva Park, Old Weston",2,1,1,0,0,2
+56-02,"Colossus, Rowntree Dairy",2,1,1,0,0,2
+56-04,"Blue Willow, Carlauren, Chancellor, Chrislea, Fieldstone, Gregory, Northview, Roytec",8,5,5,0,0,40
+56-06,"Astona, Crestmount, Greenpark, Valeria",4,2,2,0,0,8
+56-08,"Ashberry, Comdel, Davos, Gridiron, Hawkview, Hawstone, La Rocca, Maria Antonia, Villa Royale",9,5,5,0,0,45
+56-10,"Canada, Chatfield, Farooq, Greenbrooke, Lormel, Retreat, Stanton, Thule, Vedette",9,2,2,0,0,18
+56-12,"Mattucci, Phillips",2,,,,,
+56-16,"Centre View, Laskay, Laskay Mills, Mill, Old Church, Old Forge",6,1,1,0,0,6
+56-22,Burrows,1,,,,,
+56-24,Churchill,1,,,,,
+57-01,"Hanlan, Vinyl",2,2,2,0,0,4
+57-02,"Pine York, Strada, Tall Grass",3,1,1,0,0,3
+57-04,"Alderson, Chancellor, Embassy, Garview, Goldpark, Hayhoe, Pine Grove, Royal Garden, Villa Park, Willis",10,2,2,0,0,20
+57-08,"Archambault, Davos",2,,,,,
+57-10,"Ballantyne, Brant, Pine Heights, Purple Creek",4,3,3,0,0,12
+65-01,"Denison, Gibson, Masseyfield",3,2,2,0,0,6
+65-02,"Denison, McNabb, McPherson",3,2,2,0,0,6
+65-04,"Cedarland, Clegg, Enterprise",3,3,3,0,0,9
+65-06,"Apple Creek, Baycliffe, Carlton, Glencove",4,3,3,0,0,12
+65-08,"Cachet, Calvert, Glenbourne Park",3,,,,,
+65-10,"Heritage Hill, Vine Cliff",2,,,,,
+65-16,Warden,1,,,,,
+65-20,"International, Logan",2,,,,,
+65-22,"Falcon Heights, Slaters",2,,,,,
+65-30,"Callwood, Riverstone",2,,,,,
+65-32,Peter Schneider,1,,,,,
+65-40,John Rye,1,,,,,
+67-01,"Coleraine, Denison, Devonshire, Elson, Gillingham",5,2,2,0,0,10
+67-02,"Denison, Highglen",2,2,2,0,0,4
+67-03,Old McCowan,1,,,,,
+67-04,"Southdale, Unionville",2,2,2,0,0,4
+67-06,"Bullock, Carlton, Heritage, Manhattan, Raymerville",5,4,4,0,0,20
+67-08,"Bay, Bur Oak, Castlemore, James Parrott, Percy Reesor, Trail Ridge, Wilfred Murison",7,3,3,0,0,21
+67-14,McCowan,1,,,,,
+67-32,Mill,1,,,,,
+67-38,Pelosi,1,,,,,
+67-42,Manor Ridge,1,,,,,
+68-01,"Denison, Elson",2,2,2,0,0,4
+68-02,"Denison, Golden, Highglen, Karachi, Kirkham, New Delhi",6,3,3,0,0,18
+68-04,"James Scott, Princess",2,,,,,
+69-03,"Copper Creek, Rouge Bank",2,,,,,
+69-04,"Berczy, Delmark, Kenilworth",3,1,1,0,0,3
+69-06,"Church, Cornell Park, Fincham, Merlin, Rose, Rustle Woods, Settlement Park, Tiers, White's Hill",9,4,4,0,0,36
+69-08,"Bur Oak, Northvale, Victoria Wood",3,1,1,0,0,3
+69-14,"Hare Farm, Hoover Park, Reeves Way, Sunset, Wingarden",5,4,4,0,0,20
+69-16,"Baker Hill, Bayberry, Elm, Harold, John Davis, Meridian, Millard, Recreation, Rupert",9,1,1,0,0,9
+69-18,Wallace Park,1,,,,,
+69-20,"Bomar, Castle, Sam Davis",3,,,,,
+69-22,"Cedarvale, Churchill, Coultice, Forfardale, Lakeshore, Maple Grove, Mitchell, Valley, Valleyfield",9,,,,,
+69-90,Riverwalk,1,,,,,
+69-91,"Copper Creek, Oakborough, Rizal, Rouge Bank",4,1,1,0,0,4
+71-19W,Rivermede,1,,,,,
+71-22E,"Carl Tennen, New Westminster, North, Taiga, Wade",5,,,,,
+71-22M,"Carl Tennen, Concord, Disera, New Westminster, North, Taiga, Vaughan, Wade",8,,,,,
+71-22W,"Concord, Disera, New Westminster, Taiga, Vaughan",5,,,,,
+71-34,"Birchmount, Crown Steel, Gough, McDowell",4,4,4,0,0,16
+71-36,"Beckenridge, Bethune, Brimley, Caldbeck, Canning, Dunnet, Hoake, Noble, Redkey, Tillie",10,2,2,0,0,20
+71-38,"Canfield, Coppard, Featherstone, Lepp, Middlefield, Vanni",6,6,6,0,0,36
+71-40,"Boxwood, Chatelaine, Havelock, Horstman, Legacy, Ninth, Roxbury",7,3,3,0,0,21
+71-41,"Barter, Ninth",2,2,2,0,0,4
+71-42,"Riverwalk, Vettese",2,1,1,0,0,2
+72-07,Anatolian,1,2,1,1,0,2
+72-08,"Innovation, Line",2,3,2,1,0,6
+72-14,"Ansley Grove, Balding, Stan, Valeria",4,3,3,0,0,12
+72-15,"Silmar, Terecar",2,2,2,0,0,4
+72-16,"Edgeley, Millway",2,4,3,0,1,8
+72-20,"Connie, Planchet, Rivermede, Spinnaker, Staffern",5,4,4,0,0,20
+72-21,"Pleasant Ridge, Timberview",2,2,2,0,0,4
+73-08,"McGillivray, Simmons",2,2,1,1,0,4
+73-10,"Forest Fountain, Napa Valley, Vaughan Mills",3,3,3,0,0,9
+73-14,"Babak, Fossil Hill, Saint Clare, Velmar, Via Campanile",5,4,4,0,0,20
+73-15,Vellore Woods,1,3,2,0,1,3
+73-16,"Julliard, Sweetriver",2,3,2,0,1,6
+73-18,"Creditstone, Greenock, Melville, Sherwood Park, Wedgewood",5,6,6,0,0,30
+73-20,"Barrhill, Confederation, Forest Run, Grand Trunk, Jacob Keffer, Peter Rupert, Westburne",7,5,5,0,0,35
+73-22,"Blue Grouse, Crimson Forest, Ilan Ramon, Pleasant Ridge, Thomas Cook, Thornhill Woods",6,5,5,0,0,30
+73-24,"Avenue, Ayr, Myers, Okanagan, Plaisance, Sala",6,2,2,0,0,12
+73-26,"16th, Berwick, Elm, Fern, Lloyd Hill",5,5,5,0,0,25
+73-28,"Dewbourne, Granton, Old 16th, Spadina, Strathearn, Valleymede",6,4,4,0,0,24
+73-29,"Mural, Vogell",2,3,2,0,1,6
+73-30,Cachet Woods,1,2,1,0,1,2
+73-32,"16th, Buttonfield, Greystone, Lockridge, Nufield, Rodick, Townson, Village Gate",8,4,4,0,0,32
+73-34,"Aitken, Country Estates, Normandale, Village, Yorkton",5,4,4,0,0,20
+73-36,"Harbord, Ivanhoe, Longwater, Saratoga, Shorthill, Stonebridge, The Bridle, William Berczy",8,4,4,0,0,32
+73-38,"Alexander Lawrie, Cairns, Heritage Corners, Mingay, Peter, Quarry Stone, Roy Rainey, Stone Mason",8,3,3,0,0,24
+73-40,"Alfred Paterson, Chancery, Elizabeth, Fincham, Lakeside Vista, Mintleaf, Swan Lake, Williamson",8,4,4,0,0,32
+73-41,"Black Creek, Bur Oak, Country Glen",3,3,3,0,0,9
+73-42,Cornell Rouge,1,1,1,0,0,1
+73-90,"16th, Northern Heights",2,,,,,
+74-24,"Columbus, Doubletree, Plantation, Sawmill Valley",4,3,3,0,0,12
+74-26,"Cane, Kent, Sandford, Steven",4,4,4,0,0,16
+74-28,"College Manor, Fernbank, Gordon, Willowick",4,4,4,0,0,16
+74-29,"Harry Walker, Kingdale",2,2,2,0,0,4
+74-40,Maple Bush,1,1,0,0,1,1
+77-24,"Karissa, Oak, Park, Pleasant, River, Sand",6,,,,,
+77-26,Queens,1,,,,,
+78-46,The Queensway,1,2,2,0,0,2
+78-48,"Beach, Cedar, Cook's Bay, Craigmawr, Elmview, Frederick, Garden, Gwendolyn, Medina, Nida, Parkview, Rayners, Shorecrest, Silas, Simcoe, Spring, The Queensway, Tulip",18,1,1,0,0,18
+78-50,"Alice, Boyers, Clarlyn, Duke, Evelyn, Ferncroft, First, Golf, High Gwillim, Nellie, New Forest, Orchard Beach, Pine Post",13,,,,,
+78-52,"Bouchier, Boyers, Coxwell, Curley, Deer Park, Pine Post, Raines",7,,,,,
+78-54,"Deer Park, Lennox, Sheppard, Wolford",4,,,,,
+78-56,"Elmwood, Norval",2,,,,,
+78-58,"Carol, Churchill, Jacksonville, Joel, Kennedy, McNeil, Rockaway, Sedore, Third, Willowview",10,,,,,
+78-60,"Fairbank, Farley, Huntley, Kennedy, Montsell, Salvation Army",6,,,,,
+78-62,"Alexander, Birch, Brule Lakeway, Christidis, Edith, Hardwood, Kelenna, Liscoumb, Louisa, Marie, Salvation Army, South",12,,,,,
+79-29,"Broadview, Highcastle",2,,,,,
+79-54,"Forestry, Station",2,,,,,
+80-44,"Black River, Joan, Maple, Queen, River, Roxanna, Scotia, Stadacona",8,1,1,0,0,8
+82-44,"Peers, York",2,,,,,
+82-91,Cedartam,1,,,,,
+83-33,"Charlotte Abby, Holland Vista, Spruce",3,,,,,
+83-34,Oriole,1,,,,,
+88-38,"John Link, McDonough",2,,,,,
+95-10,Martin Grove,1,,,,,
+95-14,"Gaudaur, Pearce, Scholes",3,,,,,
+95-15,"Director, Old Weston",2,,,,,
+95-16,"Adesso, Sante",2,,,,,
+95-18,Settler,1,,,,,
+95-20,"Alness, Capstan, Futurity, Tandem",4,,,,,
+95-22,"Conley, New Westminster, Thurman",3,,,,,
+95-24,"Emerald, Hilda, Palm Gate",3,,,,,
+95-26,"Dudley, Grandview, Henderson, Jewell, Willowdale",5,,,,,
+95-28,"Canadiana, Fairway Heights, Laureleaf, Leslie, Old English, Olive Villa, Valloncliffe, Waggoners Wells",8,,,,,
+95-32,"Acadia, Esna Park, Ferrier, Victoria Park",4,,,,,
+95-34,"Birchmount, Putnam",2,,,,,
+95-36,"Brimley, Fenton, Hillcroft, Midland, Old Kennedy, Turff",6,,,,,
+95-38,"Marydale, Middlefield, Shadlock",3,,,,,
+95-40,"Eastvale, Kirkham",2,,,,,

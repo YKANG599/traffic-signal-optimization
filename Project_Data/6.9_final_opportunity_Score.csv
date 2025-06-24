@@ -1,0 +1,422 @@
+SEGMENTID,FULL_NAME,Total_Intersections_Count,Signalized_Intersection_Count,Opportunity_Score,ODDS
+2-Jan,Yonge Street,15,7,105,0.47
+3-Jan,Yonge Street,10,2,20,0.2
+01-14M,Yonge Street,4,,,
+16-Jan,Yonge Street,6,3,18,0.5
+18-Jan,Yonge Street,10,5,50,0.5
+20-Jan,Yonge Street,7,3,21,0.43
+01-26M,Yonge Street,4,,,
+30-Jan,Yonge Street,6,6,36,1
+Jan-34,Highway 11,2,3,6,1.5
+1-Mar,Kennedy Road,2,2,4,1
+2-Mar,Kennedy Road,3,4,12,1.33
+3-Mar,Kennedy Road,1,1,1,1
+4-Mar,Kennedy Road,7,3,21,0.43
+6-Mar,Kennedy Road,6,4,24,0.67
+8-Mar,Kennedy Road,11,4,44,0.36
+14-Mar,Kennedy Road,1,,,
+16-Mar,Kennedy Road,1,,,
+22-Mar,Kennedy Road,3,,,
+24-Mar,Kennedy Road,1,,,
+Mar-34,Kennedy Road,1,,,
+Mar-54,Kennedy Road,6,,,
+1-Jun,Keele Street,3,3,9,1
+2-Jun,Keele Street,3,1,3,0.33
+4-Jun,Keele Street,3,3,9,1
+6-Jun,Keele Street,3,1,3,0.33
+8-Jun,Keele Street,10,5,50,0.5
+10-Jun,Keele Street,6,4,24,0.67
+12-Jun,Keele Street,2,2,4,1
+14-Jun,Keele Street,1,1,1,1
+16-Jun,Keele Street,6,3,18,0.5
+18-Jun,Keele Street,8,1,8,0.12
+22-Jun,Keele Street,2,1,2,0.5
+7-Jul,Highway 7,2,2,4,1
+8-Jul,Highway 7,1,2,2,2
+10-Jul,Highway 7,3,4,12,1.33
+11-Jul,Highway 7,3,1,3,0.33
+07-12E,Highway 7,2,,,
+07-12M,Highway 7,1,,,
+07-12W,Highway 7,3,,,
+07-14E,Highway 7,3,,,
+07-14W,Highway 7,3,,,
+07-15E,Highway 7,1,,,
+07-16E,Highway 7,4,,,
+07-16W,Highway 7,4,,,
+07-18E,Highway 7,3,,,
+07-18W,Highway 7,2,,,
+07-19E,Highway 7,2,,,
+07-19W,Highway 7,2,,,
+20-Jul,Highway 7,3,2,6,0.67
+22-Jul,Highway 7,1,2,2,2
+07-24E,Highway 7,1,,,
+07-24W,Highway 7,1,,,
+07-26E,Highway 7,2,,,
+07-26W,Highway 7,2,,,
+07-28E,Highway 7,5,,,
+07-28W,Highway 7,6,,,
+07-29E,Highway 7,1,,,
+07-29W,Highway 7,2,,,
+07-30E,Highway 7,2,,,
+07-30W,Highway 7,3,,,
+07-32E,Highway 7,5,,,
+07-32W,Highway 7,6,,,
+Jul-34,Highway 7,13,7,91,0.54
+Jul-36,Highway 7,4,4,16,1
+Jul-38,Highway 7,10,4,40,0.4
+Jul-40,Highway 7,8,3,24,0.38
+Jul-41,Highway 7,6,2,12,0.33
+Jul-92,Connector Road,1,,,
+1-Aug,Woodbine Avenue,4,2,8,0.5
+2-Aug,Woodbine Avenue,2,2,4,1
+3-Aug,Woodbine Avenue,6,4,24,0.67
+4-Aug,Woodbine Avenue,3,1,3,0.33
+6-Aug,Woodbine Avenue,9,5,45,0.56
+8-Aug,Woodbine Avenue,6,2,12,0.33
+10-Aug,Woodbine Avenue,6,3,18,0.5
+12-Aug,Woodbine Avenue,7,3,21,0.43
+16-Aug,Woodbine Avenue,3,,,
+18-Aug,Woodbine Avenue,2,,,
+20-Aug,Woodbine Avenue,2,,,
+22-Aug,Woodbine Avenue,6,,,
+30-Aug,Woodbine Avenue,1,,,
+Aug-32,Woodbine Avenue,1,1,1,1
+Aug-44,Woodbine Avenue,1,2,2,2
+Aug-46,Woodbine Avenue,7,4,28,0.57
+Aug-48,Woodbine Avenue,2,2,4,1
+Aug-55,Woodbine Avenue,1,,,
+Sep-52,High Street,9,1,9,0.11
+Sep-53,Dalton Road,2,1,2,0.5
+Sep-54,Dalton Road,7,1,7,0.14
+8-Nov,King Road,6,,,
+10-Nov,King Road,7,2,14,0.29
+18-Nov,King Road,5,3,15,0.6
+20-Nov,King Road,11,5,55,0.45
+22-Nov,King Road,1,1,1,1
+24-Nov,King Road,9,4,36,0.44
+2-Dec,Don Mills Road,1,2,2,2
+3-Dec,Leslie Street,6,4,24,0.67
+4-Dec,Leslie Street,3,2,6,0.67
+6-Dec,Leslie Street,6,3,18,0.5
+8-Dec,Leslie Street,4,2,8,0.5
+10-Dec,Leslie Street,4,2,8,0.5
+12-Dec,Leslie Street,3,2,6,0.67
+14-Dec,Leslie Street,1,1,1,1
+16-Dec,Leslie Street,2,1,2,0.5
+20-Dec,Leslie Street,2,,,
+22-Dec,Leslie Street,1,,,
+24-Dec,Leslie Street,6,2,12,0.33
+26-Dec,Leslie Street,9,2,18,0.22
+27-Dec,Leslie Street,3,,,
+28-Dec,Leslie Street,5,2,10,0.4
+30-Dec,Leslie Street,8,5,40,0.62
+Dec-32,Leslie Street,6,1,6,0.17
+Dec-36,Leslie Street,4,,,
+Dec-37,Leslie Street,2,,,
+Dec-44,The Queensway South,16,2,32,0.12
+Dec-46,The Queensway South,20,4,80,0.2
+13-24,Bradford Street,2,1,2,0.5
+13-26,Mount Albert Road,10,2,20,0.2
+13-28,Mount Albert Road,3,2,6,0.67
+13-29,Mount Albert Road,7,1,7,0.14
+13-39,Mount Albert Road,3,2,6,0.67
+13-40,Mount Albert Road,4,,,
+14-18,King-Vaughan Road,1,,,
+14-22,King-Vaughan Road,1,,,
+14-26,Stouffville Road,2,2,4,1
+14-28,Stouffville Road,3,1,3,0.33
+14-29,Stouffville Road,1,3,3,3
+14-30,Stouffville Road,3,1,3,0.33
+14-32,Stouffville Road,1,1,1,1
+14-36,Stouffville Road,1,1,1,1
+15-20,17th Sideroad,1,,,
+15-24,Wellington Street West,11,5,55,0.45
+15-26,Wellington Street East,10,4,40,0.4
+15-28,Wellington Street East,4,3,12,0.75
+15-29,Wellington Street East,2,3,6,1.5
+15-30,Aurora Road,1,1,1,1
+15-32,Aurora Road,1,2,2,2
+15-36,Aurora Road,2,1,2,0.5
+15-38,Aurora Road,4,1,4,0.25
+15-40,Aurora Road,3,2,6,0.67
+15-42,Aurora Road,2,,,
+16-12,Lloydtown/Aurora Road,1,,,
+16-14,Lloydtown/Aurora Road,2,,,
+17-01,Islington Avenue,2,,,
+17-02,Islington Avenue,2,,,
+17-04,Islington Avenue,9,3,27,0.33
+17-06,Islington Avenue,5,2,10,0.4
+17-08,Islington Avenue,7,3,21,0.43
+18-56,Park Road,1,1,1,1
+18-58,Park Road,5,,,
+19-24,Green Lane West,2,3,6,1.5
+19-28,Green Lane East,2,3,6,1.5
+19-29,Green Lane East,1,3,3,3
+21-52,Pefferlaw Road,8,,,
+21-53,Pefferlaw Road,3,,,
+21-54,Pefferlaw Road,1,,,
+24-02,Highway 50,1,,,
+24-04,Highway 50,3,,,
+24-06,Highway 50,2,,,
+25-06,Major Mackenzie Drive West,1,,,
+25-08,Major Mackenzie Drive West,3,4,12,1.33
+25-10,Major Mackenzie Drive West,1,1,1,1
+25-14,Major Mackenzie Drive West,9,4,36,0.44
+25-15,Major Mackenzie Drive West,4,4,16,1
+25-16,Major Mackenzie Drive West,3,2,6,0.67
+25-18,Major Mackenzie Drive West,7,6,42,0.86
+25-20,Major Mackenzie Drive West,6,4,24,0.67
+25-22,Major Mackenzie Drive West,4,3,12,0.75
+25-24,Major Mackenzie Drive West,6,4,24,0.67
+25-26,Major Mackenzie Drive East,14,5,70,0.36
+25-28,Major Mackenzie Drive East,6,7,42,1.17
+25-29,Major Mackenzie Drive East,3,3,9,1
+25-30,Major Mackenzie Drive East,2,3,6,1.5
+25-32,Major Mackenzie Drive East,7,2,14,0.29
+25-34,Major Mackenzie Drive East,3,4,12,1.33
+25-36,Major Mackenzie Drive East,5,3,15,0.6
+25-38,Major Mackenzie Drive East,5,3,15,0.6
+25-41,Major Mackenzie Drive East,1,,,
+25-92,Major Mackenzie Drive West,3,,,
+26-24,St John's Sideroad,5,,,
+26-26,St John's Sideroad,6,,,
+26-28,St John's Sideroad,6,,,
+26-29,St John's Sideroad,2,,,
+27-02,Highway 27,2,2,4,1
+27-04,Highway 27,6,3,18,0.5
+27-06,Highway 27,4,3,12,0.75
+27-08,Highway 27,2,,,
+27-09,Highway 27,1,,,
+27-10,Highway 27,1,,,
+27-12,Highway 27,4,1,4,0.25
+27-16,Highway 27,5,1,5,0.2
+27-18,Highway 27,7,3,21,0.43
+27-28,Highway 27,5,1,5,0.2
+29-24,Gamble Road,8,2,16,0.25
+29-26,19th Avenue,8,1,8,0.12
+30-14,York/Durham Line,4,,,
+31-24,Davis Drive West,6,4,24,0.67
+31-25E,Davis Drive,7,,,
+31-25W,Davis Drive,7,,,
+31-26E,Davis Drive,4,,,
+31-26W,Davis Drive,3,,,
+31-28E,Davis Drive,2,,,
+31-28M,Davis Drive,7,,,
+31-28W,Davis Drive,4,,,
+31-29,Davis Drive,3,4,12,1.33
+31-32,Davis Drive,2,1,2,0.5
+31-38,Davis Drive,1,,,
+32-28,Ravenshoe Road,3,,,
+32-30,Ravenshoe Road,2,1,2,0.5
+32-56,Ravenshoe Road,1,,,
+33-30,Glenwoods Avenue,2,2,4,1
+34-02,Bayview Avenue,10,2,20,0.2
+34-03,Bayview Avenue,6,6,36,1
+34-06,Bayview Avenue,9,4,36,0.44
+34-08,Bayview Avenue,8,3,24,0.38
+34-10,Bayview Avenue,14,4,56,0.29
+34-12,Bayview Avenue,4,2,8,0.5
+34-14,Bayview Avenue,4,,,
+34-16,Bayview Avenue,5,2,10,0.4
+34-18,Bayview Avenue,2,,,
+34-20,Bayview Avenue,2,,,
+34-22,Bayview Avenue,4,2,8,0.5
+34-24,Bayview Avenue,7,6,42,0.86
+34-26,Bayview Avenue,8,5,40,0.62
+34-27,Bayview Avenue,5,,,
+34-27,Prospect Street,4,,,
+34-28,Prospect Street,11,2,22,0.18
+34-34,2nd Concession Road,3,,,
+34-36,2nd Concession Road,1,,,
+34-90,Royal Orchard Boulevard,1,,,
+38-02,Bathurst Street,5,5,25,1
+38-03N,Bathurst Street,3,,,
+38-03S,Bathurst Street,5,,,
+38-06M,Bathurst Street,4,,,
+38-06N,Bathurst Street,1,,,
+38-08,Bathurst Street,9,4,36,0.44
+38-10,Bathurst Street,7,2,14,0.29
+38-12,Bathurst Street,3,1,3,0.33
+38-14,Bathurst Street,4,2,8,0.5
+38-16,Bathurst Street,3,3,9,1
+38-18,Bathurst Street,7,1,7,0.14
+38-20,Bathurst Street,1,1,1,1
+38-22,Bathurst Street,2,2,4,1
+38-24,Bathurst Street,4,,,
+38-26,Bathurst Street,4,,,
+38-28,Bathurst Street,3,3,9,1
+38-30,Bathurst Street,2,1,2,0.5
+40-20,15th Sideroad,1,,,
+40-24,Bloomington Road,4,4,16,1
+40-26,Bloomington Road,4,2,8,0.5
+40-28,Bloomington Road,1,1,1,1
+40-32,Bloomington Road,3,1,3,0.33
+40-40,Bloomington Road,1,,,
+40-42,Bloomington Road,1,2,2,2
+45-26,Doane Road,2,,,
+45-28,Doane Road,1,,,
+48-02,Donald Cousens Parkway,1,1,1,1
+48-04,Donald Cousens Parkway,2,1,2,0.5
+48-06,Donald Cousens Parkway,4,,,
+48-08,Donald Cousens Parkway,1,1,1,1
+48-09,Donald Cousens Parkway,4,2,8,0.5
+49-08,Nashville Road,8,,,
+49-14,Teston Road,2,,,
+49-15,Teston Road,1,2,2,2
+49-16,Teston Road,2,2,4,1
+49-18,Teston Road,2,3,6,1.5
+49-20,Teston Road,1,1,1,1
+49-22,Teston Road,6,2,12,0.33
+49-24,Elgin Mills Road West,7,4,28,0.57
+49-26,Elgin Mills Road East,8,5,40,0.62
+49-28,Elgin Mills Road East,3,4,12,1.33
+49-29,Elgin Mills Road East,1,3,3,3
+49-31,Elgin Mills Road East,3,2,6,0.67
+51-32,Yonge Street,2,,,
+51-33,Yonge Street,7,,,
+51-34,Yonge Street,4,,,
+51-36,Yonge Street,3,,,
+53-02,Dufferin Street,5,4,20,0.8
+53-03,Dufferin Street,4,2,8,0.5
+53-06,Dufferin Street,7,3,21,0.43
+53-08,Dufferin Street,6,3,18,0.5
+53-10,Dufferin Street,3,,,
+53-12,Dufferin Street,4,,,
+53-16,Dufferin Street,1,1,1,1
+53-18,Dufferin Street,2,1,2,0.5
+53-20,Dufferin Street,1,,,
+55-02,Jane Street,3,2,6,0.67
+55-04,Jane Street,8,4,32,0.5
+55-06,Jane Street,8,4,32,0.5
+55-08,Jane Street,4,4,16,1
+55-10,Jane Street,9,5,45,0.56
+55-12,Jane Street,1,,,
+55-16,Jane Street,1,1,1,1
+55-18,Jane Street,1,,,
+55-22,Jane Street,3,,,
+55-24,Jane Street,2,,,
+56-01,Weston Road,2,1,2,0.5
+56-02,Weston Road,2,1,2,0.5
+56-04,Weston Road,8,5,40,0.62
+56-06,Weston Road,4,2,8,0.5
+56-08,Weston Road,9,5,45,0.56
+56-10,Weston Road,9,2,18,0.22
+56-12,Weston Road,2,,,
+56-16,Weston Road,6,1,6,0.17
+56-22,Weston Road,1,,,
+56-24,Weston Road,1,,,
+57-01,Pine Valley Drive,2,2,4,1
+57-02,Pine Valley Drive,3,1,3,0.33
+57-04,Pine Valley Drive,10,2,20,0.2
+57-08,Pine Valley Drive,2,,,
+57-10,Pine Valley Drive,4,3,12,0.75
+65-01,Warden Avenue,3,2,6,0.67
+65-02,Warden Avenue,3,2,6,0.67
+65-04,Warden Avenue,3,3,9,1
+65-06,Warden Avenue,4,3,12,0.75
+65-08,Warden Avenue,3,,,
+65-10,Warden Avenue,2,,,
+65-16,Warden Avenue,1,,,
+65-20,Warden Avenue,2,,,
+65-22,Warden Avenue,2,,,
+65-30,Warden Avenue,2,,,
+65-32,Warden Avenue,1,,,
+65-40,Warden Avenue,1,,,
+67-01,McCowan Road,5,2,10,0.4
+67-02,McCowan Road,2,2,4,1
+67-03,McCowan Road,1,,,
+67-04,McCowan Road,2,2,4,1
+67-06,McCowan Road,5,4,20,0.8
+67-08,McCowan Road,7,3,21,0.43
+67-14,McCowan Road,1,,,
+67-32,McCowan Road,1,,,
+67-38,McCowan Road,1,,,
+67-42,McCowan Road,1,,,
+68-01,Markham Road,2,2,4,1
+68-02,Markham Road,6,3,18,0.5
+68-04,Markham Road,2,,,
+69-03,Ninth Line,2,,,
+69-04,Ninth Line,3,1,3,0.33
+69-06,Ninth Line,9,4,36,0.44
+69-08,Ninth Line,3,1,3,0.33
+69-14,Ninth Line,5,4,20,0.8
+69-16,Ninth Line,9,1,9,0.11
+69-18,Ninth Line,1,,,
+69-20,Ninth Line,3,,,
+69-22,Ninth Line,9,,,
+69-90,Box Grove Bypass,1,,,
+69-91,Box Grove Bypass,4,1,4,0.25
+71-22E,Centre Street,5,,,
+71-22W,Centre Street,5,,,
+71-34,14th Avenue,4,4,16,1
+71-36,14th Avenue,10,2,20,0.2
+71-38,14th Avenue,6,6,36,1
+71-40,14th Avenue,7,3,21,0.43
+71-41,14th Avenue,2,2,4,1
+71-42,14th Avenue,2,1,2,0.5
+72-07,Langstaff Road,1,2,2,2
+72-08,Langstaff Road,2,3,6,1.5
+72-14,Langstaff Road,4,3,12,0.75
+72-15,Langstaff Road,2,2,4,1
+72-16,Langstaff Road,2,4,8,2
+72-20,Langstaff Road,5,4,20,0.8
+72-21,Langstaff Road,2,2,4,1
+73-08,Rutherford Road,2,2,4,1
+73-10,Rutherford Road,3,3,9,1
+73-14,Rutherford Road,5,4,20,0.8
+73-15,Rutherford Road,1,3,3,3
+73-16,Rutherford Road,2,3,6,1.5
+73-18,Rutherford Road,5,6,30,1.2
+73-20,Rutherford Road,7,5,35,0.71
+73-22,Rutherford Road,6,5,30,0.83
+73-24,Carrville Road,6,2,12,0.33
+73-26,16th Avenue,5,5,25,1
+73-28,16th Avenue,6,4,24,0.67
+73-29,16th Avenue,2,3,6,1.5
+73-30,16th Avenue,1,2,2,2
+73-32,16th Avenue,8,4,32,0.5
+73-34,16th Avenue,5,4,20,0.8
+73-36,16th Avenue,8,4,32,0.5
+73-38,16th Avenue,8,3,24,0.38
+73-40,16th Avenue,8,4,32,0.5
+73-41,16th Avenue,3,3,9,1
+73-42,16th Avenue,1,1,1,1
+74-24,Mulock Drive,4,3,12,0.75
+74-26,Mulock Drive,4,4,16,1
+74-28,Mulock Drive,4,4,16,1
+74-29,Mulock Drive,2,2,4,1
+74-40,Vivian Road,1,1,1,1
+77-24,Queensville Sideroad West,6,,,
+77-26,Queensville Sideroad,1,,,
+78-46,Morton Avenue,1,2,2,2
+78-48,Metro Road North,6,,,
+78-48,Metro Road South,12,1,12,0.08
+78-50,Metro Road North,13,,,
+78-52,Metro Road North,7,,,
+78-54,Metro Road North,4,,,
+78-56,Metro Road North,2,,,
+78-58,Metro Road North,10,,,
+78-60,Metro Road North,6,,,
+78-62,Metro Road North,12,,,
+79-29,Old Homestead Road,2,,,
+79-54,Old Homestead Road,2,,,
+80-44,Black River Road,8,1,8,0.12
+82-44,Victoria Road,2,,,
+83-33,Holland Landing Road,3,,,
+83-34,Holland Landing Road,1,,,
+88-38,Baseline Road,2,,,
+95-10,Steeles Avenue West,1,,,
+95-14,Steeles Avenue West,3,,,
+95-15,Steeles Avenue West,2,,,
+95-16,Steeles Avenue West,2,,,
+95-18,Steeles Avenue West,1,,,
+95-20,Steeles Avenue West,4,,,
+95-22,Steeles Avenue West,3,,,
+95-24,Steeles Avenue West,3,,,
+95-26,Steeles Avenue East,5,,,
+95-28,Steeles Avenue East,8,,,
+95-32,Steeles Avenue East,4,,,
+95-34,Steeles Avenue East,2,,,
+95-36,Steeles Avenue East,6,,,
+95-38,Steeles Avenue East,3,,,
+95-40,Steeles Avenue East,2,,,
