@@ -1,0 +1,33 @@
+---
+title: "test"
+output: html_document
+date: "2025-06-03"
+---
+```{r}
+library(DBI)
+library(odbc)
+```
+
+
+```{r}
+con <- DBI::dbConnect(
+  odbc::odbc(),
+  Driver             = "ODBC Driver 17 for SQL Server",
+  Server             = r"(YKR-DBS-GIS1\SQLDB1)",
+  Database           = "SDW",
+  Trusted_Connection = "Yes"
+)
+```
+
+```{r}
+tables <- DBI::dbListTables(con)
+trf_tables <- grep("TRF", tables, ignore.case = TRUE, value = TRUE)
+print(trf_tables)
+```
+
+```{r}
+df <- DBI::dbReadTable(con, "TRFSIGNALIZEDINTERSECTION")
+View(df)  # Opens in RStudio's data viewer
+write.csv(df, "TRFSIGNALIZEDINTERSECTION.csv", row.names = FALSE)
+
+```
