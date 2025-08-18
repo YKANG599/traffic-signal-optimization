@@ -1,0 +1,5428 @@
+{
+  "32-30": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-28": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "81-48": {
+    "road_full_name": "Weirs Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-21M": {
+    "road_full_name": "Centre Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-15": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-08": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-11": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-34": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-10": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-16": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-08": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-18": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Major Mackenzie Drive West Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Cortellucci Vaughan Hospital"
+    ]
+  },
+  "12-46": {
+    "road_full_name": "The Queensway South",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-01": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-16": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-91": {
+    "road_full_name": "Bowes Road West - Keele Street Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-34": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-29": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-24": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-04": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-16": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-18": {
+    "road_full_name": "Teston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-14": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-38": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-08": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-40": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-02": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Promenade Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-12": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-15W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "77-29": {
+    "road_full_name": "Queensville Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-40": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "82-44": {
+    "road_full_name": "Victoria Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-02": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Highway 407 Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-18": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-28M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "88-36": {
+    "road_full_name": "Baseline Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-07": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-19W": {
+    "road_full_name": "Centre Street Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-15E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "51-31": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-06N": {
+    "road_full_name": "Bathurst Street Northbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-20": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "81-46": {
+    "road_full_name": "Weirs Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-34": {
+    "road_full_name": "2nd Concession Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-16": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-26": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-20": {
+    "road_full_name": "Davis Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-40": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-14": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-02": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-24": {
+    "road_full_name": "Bradford Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-02": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-03": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "24-12": {
+    "road_full_name": "Highway 50",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-28": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-34": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-29": {
+    "road_full_name": "Elgin Mills Road East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "33-30": {
+    "road_full_name": "Glenwoods Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-38": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-94": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "57-10": {
+    "road_full_name": "Pine Valley Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-08": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-10M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-14E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-12": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-08": {
+    "road_full_name": "Nashville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-91M": {
+    "road_full_name": "Highway 7 - Bathurst Street Interchange Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-26M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Richmond Hill Centre Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-26": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-54": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-29": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-99": {
+    "road_full_name": "Woodbine Avenue - Aurora Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-04": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-26": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-08S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-18": {
+    "road_full_name": "King Vaughan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-44": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-14": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-10": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-02": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-48": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-38": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "19-28": {
+    "road_full_name": "Green Lane East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-42": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-48": {
+    "road_full_name": "Metro Road South",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-04": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-20": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-12M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-54": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-26": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-22": {
+    "road_full_name": "King Vaughan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-10": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-24": {
+    "road_full_name": "Davis Drive West",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-32": {
+    "road_full_name": "2nd Concession Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-14": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-20": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-14": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-44": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-21": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-04": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "SmartVMC Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-06S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Richmond Hill Centre Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-10": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-54": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-26": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-30": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-12": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-12": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-10S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-01": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 2,
+    "bus_terminals": [
+      "Highway 407 Terminal",
+      "Pioneer Village Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-16M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "SmartVMC Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-22": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-04": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Cornell Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Markham-Stouffville Hospital"
+    ]
+  },
+  "18-46": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-41": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "26-29": {
+    "road_full_name": "St Johns Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-32": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-42": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-12": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-36": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-54": {
+    "road_full_name": "Metro Road North",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-22": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-45": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-14": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-30": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-40": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-42": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-32": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-14": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-28S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-04": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-27N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-22": {
+    "road_full_name": "Wellington Street West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-04S": {
+    "road_full_name": "Bathurst Street Southbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-28": {
+    "road_full_name": "Wellington Street East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-32": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-32": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-52": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-06": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-16": {
+    "road_full_name": "Teston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-30": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-09": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-30": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-04": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-18": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-62": {
+    "road_full_name": "Metro Road North",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-36": {
+    "road_full_name": "2nd Concession Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-92": {
+    "road_full_name": "Stouffville Road - Woodbine Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-92": {
+    "road_full_name": "Lloydtown/Aurora Road - Dufferin Street Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-24": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-37": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-26": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-22": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "77-24": {
+    "road_full_name": "Queensville Sideroad West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-12S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-14": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-26": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-01": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "82-91": {
+    "road_full_name": "Cedartam Street - Victoria Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-32W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "21-54": {
+    "road_full_name": "Pefferlaw Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-04": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-14": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-56": {
+    "road_full_name": "Metro Road North",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-30": {
+    "road_full_name": "Elgin Mills Road East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-16": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Major Mackenzie Drive West Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Cortellucci Vaughan Hospital"
+    ]
+  },
+  "31-42": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-02": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-20": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-20": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-07": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "29-26": {
+    "road_full_name": "19th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "88-38": {
+    "road_full_name": "Baseline Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-22": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-48": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-10": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-91": {
+    "road_full_name": "Warden Avenue - Old Homestead Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-10": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "80-44": {
+    "road_full_name": "Black River Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-16": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Pioneer Village Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-55": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "26-24": {
+    "road_full_name": "St Johns Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-40": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Cornell Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Markham-Stouffville Hospital"
+    ]
+  },
+  "15-18": {
+    "road_full_name": "17th Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-28E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-12": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-52": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-10": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-34": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-91S": {
+    "road_full_name": "Highway 7 - Bathurst Street Interchange Southbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-10": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-08": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-16": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "29-28": {
+    "road_full_name": "19th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-36": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-06": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "17-02": {
+    "road_full_name": "Islington Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-06": {
+    "road_full_name": "Nashville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-22": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-39": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-03": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-42": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-14S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-05": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-08M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-29": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-16": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-52": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-25E": {
+    "road_full_name": "Davis Drive Eastbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-34": {
+    "road_full_name": "Highway 11",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-06": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Cornell Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Markham-Stouffville Hospital"
+    ]
+  },
+  "14-32": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "48-02": {
+    "road_full_name": "Donald Cousens Parkway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-30": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-91": {
+    "road_full_name": "Stouffville Road - Woodbine Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "68-90": {
+    "road_full_name": "Highway 48 - Park Road Interchange",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-15M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-18": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-14": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-40": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-29W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-08": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-28": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-24": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-25M": {
+    "road_full_name": "Davis Drive Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-20": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-26": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-20": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-24": {
+    "road_full_name": "Wellington Street West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "09-91": {
+    "road_full_name": "Highway 48 - High Street Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-08": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-36": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-16E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "SmartVMC Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-15": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-39": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-34": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-97": {
+    "road_full_name": "Union Street - Woodbine Avenue Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-15": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Major Mackenzie Drive West Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "77-26": {
+    "road_full_name": "Queensville Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-14": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-24": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-18": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-44": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-16": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-36": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-38": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-02": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-26": {
+    "road_full_name": "Mulock Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-96": {
+    "road_full_name": "Woodbine Avenue - Baseline Road Ramp ",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-28": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "45-30": {
+    "road_full_name": "Doane Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-34": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-04N": {
+    "road_full_name": "Bathurst Street Northbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-22": {
+    "road_full_name": "15th Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-30": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-11": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-12": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-16": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Vaughan Mills Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-31": {
+    "road_full_name": "Elgin Mills Road East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-60": {
+    "road_full_name": "Metro Road North",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-32": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-38": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-29": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-29": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-02": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-24": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-01": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-54": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-29": {
+    "road_full_name": "Mulock Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-32M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "26-30": {
+    "road_full_name": "St Johns Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-30M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "21-52": {
+    "road_full_name": "Pefferlaw Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-94": {
+    "road_full_name": "Highway 9 - Highway 27 Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "51-34": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-52": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-28N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-03": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-40": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-42": {
+    "road_full_name": "Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "48-08": {
+    "road_full_name": "Donald Cousens Parkway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-10": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-12E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-38": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-36": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-15": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-10": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-12M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-38": {
+    "road_full_name": "Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-26": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-16": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-32": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-34": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-10": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-14": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "51-36": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "17-90": {
+    "road_full_name": "Islington Avenue - Rutherford Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-31": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "51-33": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-28M": {
+    "road_full_name": "Davis Drive Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Southlake Regional Health Centre"
+    ]
+  },
+  "79-40": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-01": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-93": {
+    "road_full_name": "Highway 27 - Highway 9 Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-41": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "83-33": {
+    "road_full_name": "Holland Landing Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-07": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-22W": {
+    "road_full_name": "Centre Street Westbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Promenade Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-44": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "21-53": {
+    "road_full_name": "Pefferlaw Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-30": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-92": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-94": {
+    "road_full_name": "Highway 7 - Highway 27 Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "24-06": {
+    "road_full_name": "Highway 50",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-08": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-08": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-28": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-20": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-91": {
+    "road_full_name": "Woodbine Avenue - Baseline Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-24": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-01": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-28": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-32": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-20": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-36": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-91": {
+    "road_full_name": "Box Grove Bypass",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "45-26": {
+    "road_full_name": "Doane Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-54": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-04M": {
+    "road_full_name": "Bathurst Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "17-01": {
+    "road_full_name": "Islington Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-40": {
+    "road_full_name": "Vivian Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-24": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-34": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "57-02": {
+    "road_full_name": "Pine Valley Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "68-04": {
+    "road_full_name": "Markham Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-30": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-18": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-26": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "45-28": {
+    "road_full_name": "Doane Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-48": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-06": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-38": {
+    "road_full_name": "Vivian Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-28": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-34": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-29": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-18": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-42": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-32": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-48": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-30": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-44": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-32": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-42": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-26": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-38": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-06": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-14": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-22": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-36": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-40": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-30": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-36": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-24": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-06N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Richmond Hill Centre Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-90": {
+    "road_full_name": "Royal Orchard Boulevard",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-91": {
+    "road_full_name": "Aurora Road - Woodbine Avenue Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-26N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-18M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-34": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-30": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-48": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-34": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-22": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-06": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-28": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "24-02": {
+    "road_full_name": "Highway 50",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-34": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-32": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-41": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Cornell Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Markham-Stouffville Hospital"
+    ]
+  },
+  "73-42": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-92": {
+    "road_full_name": "Highway 27 - Highway 7 Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-22E": {
+    "road_full_name": "Centre Street Eastbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Promenade Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-42": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-30E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "48-09": {
+    "road_full_name": "Donald Cousens Parkway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "83-34": {
+    "road_full_name": "Holland Landing Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-14": {
+    "road_full_name": "Teston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-43": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-16": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-28M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "48-04": {
+    "road_full_name": "Donald Cousens Parkway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "24-08": {
+    "road_full_name": "Highway 50",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-52": {
+    "road_full_name": "Metro Road North",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-10": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-10": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-34": {
+    "road_full_name": "Vivian Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-20": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-28W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-20": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-07": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-24": {
+    "road_full_name": "Carrville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-50": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-24": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-12": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-18": {
+    "road_full_name": "Davis Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-06": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-04": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-27M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-44": {
+    "road_full_name": "The Queensway South",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-28": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-28": {
+    "road_full_name": "Prospect Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Southlake Regional Health Centre"
+    ]
+  },
+  "12-26": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-24": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-40": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-20": {
+    "road_full_name": "King Vaughan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-18": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-93": {
+    "road_full_name": "Highway 7 - Bayview Avenue Interchange",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-20": {
+    "road_full_name": "Teston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "29-24": {
+    "road_full_name": "Gamble Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-19E": {
+    "road_full_name": "Centre Street Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-10": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-04": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-56": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-20": {
+    "road_full_name": "17th Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-46": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "09-54": {
+    "road_full_name": "Dalton Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-41": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-50": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-11": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "88-34": {
+    "road_full_name": "Baseline Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-28": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-29": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-36": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-14M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-46": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-52": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-42": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-20": {
+    "road_full_name": "15th Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-18": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-06": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "70-02": {
+    "road_full_name": "Reesor Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-03M": {
+    "road_full_name": "Bathurst Street Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Promenade Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-22": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-34": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-40": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-36": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-15": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-19W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "17-06": {
+    "road_full_name": "Islington Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-15": {
+    "road_full_name": "Teston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-97": {
+    "road_full_name": "Highway 7 - Langstaff Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-44": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-26M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-22": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-41": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-26W": {
+    "road_full_name": "Davis Drive Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Southlake Regional Health Centre"
+    ]
+  },
+  "65-38": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-36": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-18": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Pioneer Village Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-93": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-36": {
+    "road_full_name": "Vivian Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-14N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-34": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-56": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "57-08": {
+    "road_full_name": "Pine Valley Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-44": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "68-01": {
+    "road_full_name": "Markham Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-42": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "83-36": {
+    "road_full_name": "Holland Landing Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-36": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-24": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "48-03": {
+    "road_full_name": "Donald Cousens Parkway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-02": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-50": {
+    "road_full_name": "Metro Road North",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-24": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-04": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-38": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-32": {
+    "road_full_name": "Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "57-01": {
+    "road_full_name": "Pine Valley Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-32": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-02": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-30": {
+    "road_full_name": "Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "45-29": {
+    "road_full_name": "Doane Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-24": {
+    "road_full_name": "Elgin Mills Road West",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-06": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "17-08": {
+    "road_full_name": "Islington Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-16": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-28": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-02": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-22": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-36": {
+    "road_full_name": "Davis Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-46": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-16": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "51-32": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-24": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-91": {
+    "road_full_name": "Lloydtown/Aurora Road - Jane Street Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-34": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-21W": {
+    "road_full_name": "Centre Street Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-32": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-96E": {
+    "road_full_name": "Highway 7 Eastbound - Centre Steet Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-16": {
+    "road_full_name": "Yonge Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-03": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-21": {
+    "road_full_name": "Teston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-38": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-24": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Mackenzie Richmond Hill Hospital"
+    ]
+  },
+  "73-40": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-16": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-40": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "19-24": {
+    "road_full_name": "Green Lane West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-36": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-92": {
+    "road_full_name": "Bathurst Street - Major Mackenzie Drive Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-10": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-58": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-14": {
+    "road_full_name": "King Vaughan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-08": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-90": {
+    "road_full_name": "Lloydtown/Aurora Road - Highway 27 Interchange",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-21": {
+    "road_full_name": "Davis Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-07": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-12": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-36": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-12": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-14": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-50": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "19-30": {
+    "road_full_name": "Green Lane East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-28": {
+    "road_full_name": "Elgin Mills Road East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-26": {
+    "road_full_name": "Wellington Street East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "81-44": {
+    "road_full_name": "Weirs Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-95": {
+    "road_full_name": "Islington Avenue - Highway 27 Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-12": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-18": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-04": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-14": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-28": {
+    "road_full_name": "Mulock Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-10N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-44": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-32": {
+    "road_full_name": "Vivian Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-91": {
+    "road_full_name": "Major Mackenzie Drive - Bathurst Street Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-58": {
+    "road_full_name": "Metro Road North",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-28": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-43": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-47": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-18": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "88-32": {
+    "road_full_name": "Baseline Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-90": {
+    "road_full_name": "Park Road - Highway 48 Interchange",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-03": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-08": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-06S": {
+    "road_full_name": "Bathurst Street Southbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-18": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-30": {
+    "road_full_name": "Vivian Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-22": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-18": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "24-10": {
+    "road_full_name": "Highway 50",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-24": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "68-02": {
+    "road_full_name": "Markham Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-24": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-25W": {
+    "road_full_name": "Davis Drive Westbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Newmarket Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-22": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-16": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-16": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-21E": {
+    "road_full_name": "Centre Street Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-25": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-20": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-35": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-04": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-22": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-48": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-29M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-18": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-08": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-38": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-14": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-36": {
+    "road_full_name": "Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-16": {
+    "road_full_name": "Davis Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-90": {
+    "road_full_name": "Woodbine Avenue - Green Lane East Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-06": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-20": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-22": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-24W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "26-26": {
+    "road_full_name": "St Johns Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-18": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Vaughan Mills Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-42": {
+    "road_full_name": "Vivian Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "09-52": {
+    "road_full_name": "High Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-09": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "19-29": {
+    "road_full_name": "Green Lane East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "16-20": {
+    "road_full_name": "Lloydtown/Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-02": {
+    "road_full_name": "Don Mills Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-14": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-16": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-12": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-92": {
+    "road_full_name": "Aurora Road - Woodbine Avenue Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-08": {
+    "road_full_name": "Steeles Avenue West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-02": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-01": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-06M": {
+    "road_full_name": "Bathurst Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-40": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-90": {
+    "road_full_name": "Box Grove Bypass",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-40": {
+    "road_full_name": "Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "81-50": {
+    "road_full_name": "Weirs Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-20": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-26": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-91": {
+    "road_full_name": "Bathurst Street - Major Mackenzie Drive Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-06": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Vaughan Mills Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-10": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-18E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-12": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-06": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-06": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-24M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-27S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-30": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "24-01": {
+    "road_full_name": "Highway 50",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-03S": {
+    "road_full_name": "Bathurst Street Southbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Promenade Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-29": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-16": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "09-53": {
+    "road_full_name": "Dalton Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-38": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-12": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-15": {
+    "road_full_name": "King Vaughan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-08": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-30W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-29": {
+    "road_full_name": "Wellington Street East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "15-34": {
+    "road_full_name": "Aurora Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-06": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-02": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-28E": {
+    "road_full_name": "Davis Drive Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Southlake Regional Health Centre"
+    ]
+  },
+  "14-28": {
+    "road_full_name": "Stouffville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-08": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "18-50": {
+    "road_full_name": "Park Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-08": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-22": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-26": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "78-46": {
+    "road_full_name": "Morton Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-25": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-19M": {
+    "road_full_name": "Centre Street Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "56-06": {
+    "road_full_name": "Weston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-93": {
+    "road_full_name": "Bathurst Street - Green Lane West Interchange",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-47": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-03": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-98": {
+    "road_full_name": "Woodbine Avenue - Aurora Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-06M": {
+    "road_full_name": "Yonge Street Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Richmond Hill Centre Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-06": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-14W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-15": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "77-30": {
+    "road_full_name": "Queensville Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-92": {
+    "road_full_name": "Highway 7 - Yonge Street Interchange",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Richmond Hill Centre Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-22": {
+    "road_full_name": "Teston Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-36": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-14": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-18": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-04": {
+    "road_full_name": "Nashville Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-36": {
+    "road_full_name": "Highway 11",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-18": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-28W": {
+    "road_full_name": "Davis Drive Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Southlake Regional Health Centre"
+    ]
+  },
+  "31-22": {
+    "road_full_name": "Davis Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-40": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-44": {
+    "road_full_name": "14th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "17-04": {
+    "road_full_name": "Islington Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-36": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-12W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-32": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-10": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Major Mackenzie Drive West Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Cortellucci Vaughan Hospital"
+    ]
+  },
+  "67-03": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-20": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-14": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-14M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-10": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-30": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-10": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-34": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "30-06": {
+    "road_full_name": "York/Durham Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-26W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Richmond Hill Centre Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "71-22M": {
+    "road_full_name": "Centre Street Rapidway",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Promenade Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-28": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-18W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-12": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-12": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-12": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-21": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-95": {
+    "road_full_name": "Highway 7 - Highway 50 Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-04": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-20": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "13-38": {
+    "road_full_name": "Mount Albert Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-34": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-02": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-12": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-18": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-26S": {
+    "road_full_name": "Yonge Street Southbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-24E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-32": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "74-24": {
+    "road_full_name": "Mulock Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-42": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "03-46": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-10": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-16W": {
+    "road_full_name": "Highway 7 Westbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "SmartVMC Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-30": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-03": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-16": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-28": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-08N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-28": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "57-04": {
+    "road_full_name": "Pine Valley Drive",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "24-04": {
+    "road_full_name": "Highway 50",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "48-05": {
+    "road_full_name": "Donald Cousens Parkway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "67-38": {
+    "road_full_name": "McCowan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-89": {
+    "road_full_name": "Woodbine Avenue - Davis Drive Interchange",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-26E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Richmond Hill Centre Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-14": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-08": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "53-06": {
+    "road_full_name": "Dufferin Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "95-46": {
+    "road_full_name": "Steeles Avenue East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-52": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "12-27": {
+    "road_full_name": "Leslie Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-19M": {
+    "road_full_name": "Highway 7 Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-22": {
+    "road_full_name": "Major Mackenzie Drive West",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "68-03": {
+    "road_full_name": "Markham Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-38": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "49-26": {
+    "road_full_name": "Elgin Mills Road East",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-08": {
+    "road_full_name": "Highway 7",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-32E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "14-16": {
+    "road_full_name": "King Vaughan Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-12": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-26": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "26-22": {
+    "road_full_name": "18th Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-26": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-42": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "69-22": {
+    "road_full_name": "Ninth Line",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-08": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "77-28": {
+    "road_full_name": "Queensville Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-20": {
+    "road_full_name": "Rutherford Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-44": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-26E": {
+    "road_full_name": "Davis Drive Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Southlake Regional Health Centre"
+    ]
+  },
+  "03-38": {
+    "road_full_name": "Kennedy Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-91N": {
+    "road_full_name": "Highway 7 - Bathurst Street Interchange Northbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "79-35": {
+    "road_full_name": "Old Homestead Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "01-12N": {
+    "road_full_name": "Yonge Street Northbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Bernard Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "34-27": {
+    "road_full_name": "Bayview Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "72-20": {
+    "road_full_name": "Langstaff Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "08-03": {
+    "road_full_name": "Woodbine Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-03N": {
+    "road_full_name": "Bathurst Street Northbound",
+    "bus_terminals_count": 1,
+    "bus_terminals": [
+      "Promenade Terminal"
+    ],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "11-12": {
+    "road_full_name": "King Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "40-30": {
+    "road_full_name": "Bloomington Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "06-04": {
+    "road_full_name": "Keele Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "82-56": {
+    "road_full_name": "Victoria Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-08": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 2,
+    "bus_terminals": [
+      "Major Mackenzie Drive West Terminal",
+      "Vaughan Mills Terminal"
+    ],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Cortellucci Vaughan Hospital"
+    ]
+  },
+  "07-29E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "55-20": {
+    "road_full_name": "Jane Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "65-18": {
+    "road_full_name": "Warden Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "17-91": {
+    "road_full_name": "Islington Avenue - Rutherford Road Ramp",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "27-01": {
+    "road_full_name": "Highway 27",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "73-90": {
+    "road_full_name": "16th Avenue",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "07-19E": {
+    "road_full_name": "Highway 7 Eastbound",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "25-32": {
+    "road_full_name": "Major Mackenzie Drive East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "31-26M": {
+    "road_full_name": "Davis Drive Rapidway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 1,
+    "hospitals": [
+      "Southlake Regional Health Centre"
+    ]
+  },
+  "19-26": {
+    "road_full_name": "Green Lane East",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "38-24": {
+    "road_full_name": "Bathurst Street",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "26-28": {
+    "road_full_name": "St Johns Sideroad",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "48-06": {
+    "road_full_name": "Donald Cousens Parkway",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  },
+  "32-26": {
+    "road_full_name": "Ravenshoe Road",
+    "bus_terminals_count": 0,
+    "bus_terminals": [],
+    "hospitals_count": 0,
+    "hospitals": []
+  }
+}
